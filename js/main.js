@@ -20,7 +20,7 @@
   }
 
   // Reveal
-  var els = d.querySelectorAll('.card, .steps li, .faq details, .vs > div, .facts > div, .photo, .big-pk');
+  var els = d.querySelectorAll('.card, .steps li, .glass > div, .facts > div, .imgpanel, .big-pk');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
   }, { rootMargin: '0px 0px -8% 0px' });
