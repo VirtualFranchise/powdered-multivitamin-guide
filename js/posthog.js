@@ -4,5 +4,6 @@ posthog.init('phc_w6o7G4YPA9RSwxY2wcCMG59Kky8FHGiBPZmEhRvUe3P3', {
     api_host: 'https://us.i.posthog.com',
     person_profiles: 'identified_only',
     capture_pageview: true,
-    capture_pageleave: true
+    capture_pageleave: true,
+    opt_out_useragent_filter: true
 });
