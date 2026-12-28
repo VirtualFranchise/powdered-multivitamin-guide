@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://virtualfranchise.github.io/powdered-multivitamin-guide/sitemap.xml
